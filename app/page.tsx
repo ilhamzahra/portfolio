@@ -2,6 +2,20 @@
 
 import React, { useEffect, useRef } from "react";
 import Image from "next/image";
+import { 
+  MonitorSmartphone, Zap, Plug, Settings, Database, Bot, Cloud, Brain,
+  Building, Globe, Smartphone, Store, Package, Layers, Users, Cog, Code, 
+  Sparkles, CloudUpload, LayoutDashboard, ExternalLink, ArrowRight, Phone, Mail
+} from "lucide-react";
+import { motion } from "framer-motion";
+
+const GithubIcon = ({ size = 18 }: { size?: number }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+);
+
+const LinkedinIcon = ({ size = 18 }: { size?: number }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+);
 
 export default function Home() {
   const spotlightRefs = useRef<(HTMLDivElement | null)[]>([]);
@@ -56,6 +70,13 @@ export default function Home() {
         <div className="container">
           <div className="grid-2" style={{ alignItems: 'center', gap: '4rem' }}>
             <div className="fade-in-up">
+              <div style={{ marginBottom: '1.5rem', display: 'inline-flex', alignItems: 'center', gap: '0.6rem', padding: '0.4rem 1.2rem', background: 'rgba(79, 124, 255, 0.1)', border: '1px solid rgba(79, 124, 255, 0.2)', borderRadius: '99px' }}>
+                <span className="relative flex h-2.5 w-2.5">
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                  <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-blue-500"></span>
+                </span>
+                <span style={{ fontSize: '0.9rem', fontWeight: 600, color: 'var(--primary)', letterSpacing: '0.02em' }}>Hi, I'm Ilham</span>
+              </div>
               <h1 className="heading-xl">
                 Digital Solutions <span className="text-gradient">Engineer</span>
               </h1>
@@ -68,6 +89,16 @@ export default function Home() {
               <div className="delay-3 fade-in-up" style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
                 <a href="#projects" className="btn btn-primary">Explore Projects</a>
                 <a href="#contact" className="btn btn-outline">Let's Build Together</a>
+              </div>
+              <div className="delay-4 fade-in-up" style={{ display: 'flex', gap: '1.5rem', flexWrap: 'wrap', marginTop: '2.5rem', alignItems: 'center' }}>
+                <a href="mailto:hkr.ilham@gmail.com" className="flex items-center gap-2 text-slate-400 hover:text-blue-400 transition-colors text-sm font-medium">
+                  <Mail size={16} />
+                  hkr.ilham@gmail.com
+                </a>
+                <a href="tel:0756655555" className="flex items-center gap-2 text-slate-400 hover:text-blue-400 transition-colors text-sm font-medium">
+                  <Phone size={16} />
+                  0756655555
+                </a>
               </div>
             </div>
 
@@ -102,8 +133,8 @@ export default function Home() {
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem', overflowX: 'auto', paddingBottom: '1rem' }}>
               
               <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', minWidth: '100px' }}>
-                <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'var(--card-bg)', border: '1px solid var(--border-color)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1rem' }}>
-                  💻
+                <div style={{ width: '60px', height: '60px', borderRadius: '6px', background: 'var(--card-bg)', border: '1px solid var(--border-color)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1rem' }}>
+                  <MonitorSmartphone size={28} color="#38bdf8" />
                 </div>
                 <span style={{ fontWeight: 500 }}>Client</span>
                 <span className="text-muted" style={{ fontSize: '0.8rem' }}>Web/Mobile</span>
@@ -112,8 +143,8 @@ export default function Home() {
               <div style={{ color: 'var(--primary)', animation: 'pulse-glow 2s infinite' }}>➔</div>
 
               <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', minWidth: '100px' }}>
-                <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'var(--card-bg)', border: '1px solid var(--border-color)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1rem' }}>
-                  ⚡
+                <div style={{ width: '60px', height: '60px', borderRadius: '6px', background: 'var(--card-bg)', border: '1px solid var(--border-color)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1rem' }}>
+                  <Zap size={28} color="#f59e0b" fill="#f59e0b" />
                 </div>
                 <span style={{ fontWeight: 500 }}>Frontend</span>
                 <span className="text-muted" style={{ fontSize: '0.8rem' }}>Next.js/Flutter</span>
@@ -122,8 +153,8 @@ export default function Home() {
               <div style={{ color: 'var(--primary)', animation: 'pulse-glow 2s infinite 0.2s' }}>➔</div>
 
               <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', minWidth: '100px' }}>
-                <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'var(--card-bg)', border: '1px solid var(--border-color)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1rem' }}>
-                  🔌
+                <div style={{ width: '60px', height: '60px', borderRadius: '6px', background: 'var(--card-bg)', border: '1px solid var(--border-color)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1rem' }}>
+                  <Plug size={28} color="#a855f7" />
                 </div>
                 <span style={{ fontWeight: 500 }}>API Gateway</span>
                 <span className="text-muted" style={{ fontSize: '0.8rem' }}>REST/GraphQL</span>
@@ -132,8 +163,8 @@ export default function Home() {
               <div style={{ color: 'var(--primary)', animation: 'pulse-glow 2s infinite 0.4s' }}>➔</div>
 
               <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', minWidth: '100px' }}>
-                <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'var(--card-bg)', border: '1px solid var(--border-color)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1rem' }}>
-                  ⚙️
+                <div style={{ width: '60px', height: '60px', borderRadius: '6px', background: 'var(--card-bg)', border: '1px solid var(--border-color)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1rem' }}>
+                  <Settings size={28} color="#94a3b8" />
                 </div>
                 <span style={{ fontWeight: 500 }}>Backend</span>
                 <span className="text-muted" style={{ fontSize: '0.8rem' }}>Laravel/NestJS</span>
@@ -142,8 +173,8 @@ export default function Home() {
               <div style={{ color: 'var(--primary)', animation: 'pulse-glow 2s infinite 0.6s' }}>➔</div>
 
               <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', minWidth: '100px' }}>
-                <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'var(--card-bg)', border: '1px solid var(--border-color)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1rem' }}>
-                  🗄️
+                <div style={{ width: '60px', height: '60px', borderRadius: '6px', background: 'var(--card-bg)', border: '1px solid var(--border-color)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1rem' }}>
+                  <Database size={28} color="#8b5cf6" />
                 </div>
                 <span style={{ fontWeight: 500 }}>Database</span>
                 <span className="text-muted" style={{ fontSize: '0.8rem' }}>PostgreSQL/Redis</span>
@@ -152,8 +183,8 @@ export default function Home() {
               <div style={{ color: 'var(--primary)', animation: 'pulse-glow 2s infinite 0.8s' }}>➔</div>
 
               <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', minWidth: '100px' }}>
-                <div style={{ width: '60px', height: '60px', borderRadius: '16px', background: 'var(--card-bg)', border: '1px solid var(--border-color)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1rem' }}>
-                  🤖
+                <div style={{ width: '60px', height: '60px', borderRadius: '6px', background: 'var(--card-bg)', border: '1px solid var(--border-color)', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '1rem' }}>
+                  <Bot size={28} color="#ec4899" />
                 </div>
                 <span style={{ fontWeight: 500 }}>AI / Cloud</span>
                 <span className="text-muted" style={{ fontSize: '0.8rem' }}>AWS/OpenAI</span>
@@ -172,18 +203,50 @@ export default function Home() {
           
           <div className="grid-3">
             {[
-              { title: "Frontend", tools: ["Next.js", "React", "Flutter", "TypeScript", "Tailwind CSS"] },
-              { title: "Backend", tools: ["Laravel", "Node.js", "NestJS", "Express"] },
-              { title: "Database", tools: ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Supabase"] },
-              { title: "Cloud & DevOps", tools: ["Docker", "GitHub Actions", "Linux", "Vercel", "AWS", "Nginx"] },
-              { title: "Artificial Intelligence", tools: ["OpenAI", "Google Gemini", "AI Agents", "LangChain", "RAG"] },
+              { title: "Frontend", tools: [
+                { name: "Next.js", icon: "https://cdn.simpleicons.org/nextdotjs/white" },
+                { name: "React", icon: "https://cdn.simpleicons.org/react" },
+                { name: "Flutter", icon: "https://cdn.simpleicons.org/flutter" },
+                { name: "TypeScript", icon: "https://cdn.simpleicons.org/typescript" },
+                { name: "Tailwind CSS", icon: "https://cdn.simpleicons.org/tailwindcss" }
+              ] },
+              { title: "Backend", tools: [
+                { name: "Laravel", icon: "https://cdn.simpleicons.org/laravel" },
+                { name: "Node.js", icon: "https://cdn.simpleicons.org/nodedotjs" },
+                { name: "NestJS", icon: "https://cdn.simpleicons.org/nestjs" },
+                { name: "Express", icon: "https://cdn.simpleicons.org/express/white" }
+              ] },
+              { title: "Database", tools: [
+                { name: "PostgreSQL", icon: "https://cdn.simpleicons.org/postgresql" },
+                { name: "MySQL", icon: "https://cdn.simpleicons.org/mysql/white" },
+                { name: "MongoDB", icon: "https://cdn.simpleicons.org/mongodb" },
+                { name: "Redis", icon: "https://cdn.simpleicons.org/redis" },
+                { name: "Supabase", icon: "https://cdn.simpleicons.org/supabase" }
+              ] },
+              { title: "Cloud & DevOps", tools: [
+                { name: "Docker", icon: "https://cdn.simpleicons.org/docker" },
+                { name: "GitHub Actions", icon: "https://cdn.simpleicons.org/githubactions/white" },
+                { name: "Linux", icon: "https://cdn.simpleicons.org/linux/white" },
+                { name: "Vercel", icon: "https://cdn.simpleicons.org/vercel/white" },
+                { name: "AWS", iconNode: <Cloud size={16} /> },
+                { name: "Nginx", icon: "https://cdn.simpleicons.org/nginx" }
+              ] },
+              { title: "Artificial Intelligence", tools: [
+                { name: "OpenAI", iconNode: <Brain size={16} /> },
+                { name: "Google Gemini", icon: "https://cdn.simpleicons.org/googlegemini" },
+                { name: "AI Agents", iconNode: <Bot size={16} /> },
+                { name: "LangChain", icon: "https://cdn.simpleicons.org/langchain/white" },
+                { name: "RAG", iconNode: <Database size={16} /> }
+              ] },
             ].map((stack, idx) => (
               <div key={idx} className="glass-card spotlight" ref={addToRefs}>
                 <h3 className="heading-md" style={{ marginBottom: '1.5rem', color: 'var(--primary)' }}>{stack.title}</h3>
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
-                  {stack.tools.map(tool => (
-                    <span key={tool} style={{ padding: '0.4rem 1rem', background: 'rgba(255,255,255,0.05)', borderRadius: '99px', fontSize: '0.9rem', border: '1px solid rgba(255,255,255,0.05)' }}>
-                      {tool}
+                  {stack.tools.map((tool: any) => (
+                    <span key={tool.name} style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', padding: '0.4rem 1rem', background: 'rgba(255,255,255,0.05)', borderRadius: '6px', fontSize: '0.9rem', border: '1px solid rgba(255,255,255,0.05)' }}>
+                      {tool.icon && <img src={tool.icon} alt={tool.name} style={{ width: '16px', height: '16px', objectFit: 'contain' }} />}
+                      {tool.iconNode && tool.iconNode}
+                      {tool.name}
                     </span>
                   ))}
                 </div>
@@ -201,13 +264,41 @@ export default function Home() {
           
           <div className="grid-4">
             {[
-              "Enterprise Software", "Business Websites", "Mobile Applications", "POS Systems", 
-              "Inventory Systems", "ERP Solutions", "CRM Development", "Business Automation", 
-              "API Development", "AI Integration", "Cloud Deployment", "Dashboard Systems"
+              { title: "Enterprise Software", icon: Building },
+              { title: "Business Websites", icon: Globe },
+              { title: "Mobile Applications", icon: Smartphone },
+              { title: "POS Systems", icon: Store },
+              { title: "Inventory Systems", icon: Package },
+              { title: "ERP Solutions", icon: Layers },
+              { title: "CRM Development", icon: Users },
+              { title: "Business Automation", icon: Cog },
+              { title: "API Development", icon: Code },
+              { title: "AI Integration", icon: Sparkles },
+              { title: "Cloud Deployment", icon: CloudUpload },
+              { title: "Dashboard Systems", icon: LayoutDashboard }
             ].map((service, idx) => (
-              <div key={idx} className="glass-card spotlight" ref={addToRefs} style={{ padding: '1.5rem', textAlign: 'center', display: 'flex', alignItems: 'center', justifyContent: 'center', height: '120px' }}>
-                <span style={{ fontWeight: 500 }}>{service}</span>
-              </div>
+              <motion.div 
+                key={idx} 
+                className="glass-card spotlight group" 
+                ref={addToRefs as any} 
+                style={{ padding: '1.5rem', textAlign: 'left', display: 'flex', flexDirection: 'column', alignItems: 'flex-start', justifyContent: 'space-between', height: '160px', cursor: 'pointer', position: 'relative', overflow: 'hidden' }}
+                whileHover={{ y: -5, borderColor: 'rgba(79, 124, 255, 0.4)', boxShadow: '0 10px 30px -10px rgba(79, 124, 255, 0.2)' }}
+                transition={{ duration: 0.2 }}
+              >
+                <div className="absolute inset-0 bg-gradient-to-br from-blue-500/0 via-blue-500/0 to-blue-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+                <motion.div 
+                  initial={{ rotate: 0 }}
+                  whileHover={{ rotate: [0, -10, 10, -10, 0], scale: 1.1 }}
+                  transition={{ duration: 0.5 }}
+                  style={{ color: 'var(--primary)', padding: '0.6rem', background: 'rgba(79, 124, 255, 0.1)', borderRadius: '6px', border: '1px solid rgba(79, 124, 255, 0.2)', position: 'relative', zIndex: 1 }}
+                >
+                  <service.icon size={24} strokeWidth={1.5} />
+                </motion.div>
+                <div style={{ width: '100%', display: 'flex', alignItems: 'center', justifyContent: 'space-between', position: 'relative', zIndex: 1 }}>
+                  <span style={{ fontWeight: 600, fontSize: '0.95rem', color: 'var(--text-main)' }}>{service.title}</span>
+                  <ArrowRight size={16} className="text-slate-400 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 group-hover:text-blue-400 transition-all duration-300" />
+                </div>
+              </motion.div>
             ))}
           </div>
         </div>
@@ -226,7 +317,7 @@ export default function Home() {
                   <h3 className="heading-md" style={{ color: 'var(--text-main)', marginBottom: '0.2rem' }}>Founder & Lead Software Engineer</h3>
                   <div style={{ color: 'var(--primary)', fontWeight: 500, fontSize: '1.1rem' }}>IHM Tech / HKRION</div>
                 </div>
-                <div style={{ padding: '0.4rem 1rem', background: 'rgba(255,255,255,0.05)', borderRadius: '99px', fontSize: '0.9rem', color: 'var(--text-muted)' }}>
+                <div style={{ padding: '0.4rem 1rem', background: 'rgba(255,255,255,0.05)', borderRadius: '6px', fontSize: '0.9rem', color: 'var(--text-muted)' }}>
                   Present
                 </div>
               </div>
@@ -241,7 +332,7 @@ export default function Home() {
                   <h3 className="heading-md" style={{ color: 'var(--text-main)', marginBottom: '0.2rem' }}>Independent Software Architect</h3>
                   <div style={{ color: 'var(--primary)', fontWeight: 500, fontSize: '1.1rem' }}>Freelance & Consulting</div>
                 </div>
-                <div style={{ padding: '0.4rem 1rem', background: 'rgba(255,255,255,0.05)', borderRadius: '99px', fontSize: '0.9rem', color: 'var(--text-muted)' }}>
+                <div style={{ padding: '0.4rem 1rem', background: 'rgba(255,255,255,0.05)', borderRadius: '6px', fontSize: '0.9rem', color: 'var(--text-muted)' }}>
                   Previous
                 </div>
               </div>
@@ -295,10 +386,10 @@ export default function Home() {
                       <li>Integrated deep financial tools including credit management, and full customer/supplier lifecycle tracking.</li>
                     </ul>
                   </div>
-                  <div className="relative w-full h-[350px] md:h-[400px] overflow-hidden rounded-xl border border-white/10 bg-gradient-to-br from-[#050816] to-[#0a0f25] flex items-center justify-center perspective-[1000px]">
+                  <div className="relative w-full h-[350px] md:h-[400px] overflow-hidden rounded-[6px] border border-white/10 bg-gradient-to-br from-[#050816] to-[#0a0f25] flex items-center justify-center perspective-[1000px]">
                     
                     {/* Desktop Monitor Image Mockup */}
-                    <div className="absolute z-10 transform -translate-x-12 md:-translate-x-16 -translate-y-4 rotate-y-[5deg] w-[340px] h-[240px] rounded-xl overflow-hidden border-2 border-[#1e293b] shadow-2xl shadow-black/50">
+                    <div className="absolute z-10 transform -translate-x-12 md:-translate-x-16 -translate-y-4 rotate-y-[5deg] w-[340px] h-[240px] rounded-[6px] overflow-hidden border-2 border-[#1e293b] shadow-2xl shadow-black/50">
                       <Image 
                         src="/pos-desktop.png" 
                         alt="POS Desktop Dashboard" 
@@ -311,7 +402,7 @@ export default function Home() {
                     </div>
 
                     {/* Mobile/Tablet Image Mockup */}
-                    <div className="absolute z-20 transform -translate-x-[110px] md:-translate-x-[150px] translate-y-12 rotate-y-[15deg] rotate-x-[5deg] w-[110px] h-[220px] rounded-[16px] overflow-hidden border-[3px] border-[#334155] shadow-2xl shadow-black/60 bg-[#0f172a]">
+                    <div className="absolute z-20 transform -translate-x-[110px] md:-translate-x-[150px] translate-y-12 rotate-y-[15deg] rotate-x-[5deg] w-[110px] h-[220px] rounded-[6px] overflow-hidden border-[3px] border-[#334155] shadow-2xl shadow-black/60 bg-[#0f172a]">
                       <Image 
                         src="/pos-mobile.png" 
                         alt="POS Mobile Dashboard" 
@@ -349,7 +440,7 @@ export default function Home() {
 
                     {/* Laser Barcode Scanner Area */}
                     <div className="absolute z-40 transform translate-x-32 md:translate-x-44 -translate-y-12 rotate-y-[10deg]">
-                      <div className="w-20 h-24 border-2 border-dashed border-white/20 rounded-lg relative overflow-hidden bg-white/5 backdrop-blur-sm flex items-center justify-center">
+                      <div className="w-20 h-24 border-2 border-dashed border-white/20 rounded-[6px] relative overflow-hidden bg-white/5 backdrop-blur-sm flex items-center justify-center">
                         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.4)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
                           <path d="M3 7V5a2 2 0 0 1 2-2h2"></path>
                           <path d="M17 3h2a2 2 0 0 1 2 2v2"></path>
@@ -403,18 +494,18 @@ export default function Home() {
                       <li>Architected a scalable Node.js/NestJS microservices backend powered by PostgreSQL for high-volume transactions.</li>
                     </ul>
                   </div>
-                  <div className="relative w-full h-[350px] overflow-hidden rounded-xl border border-white/10 bg-gradient-to-br from-[#050816] to-[#0a0f25] flex flex-col items-center justify-center gap-6">
+                  <div className="relative w-full h-[350px] overflow-hidden rounded-[6px] border border-white/10 bg-gradient-to-br from-[#050816] to-[#0a0f25] flex flex-col items-center justify-center gap-6">
                     {/* Abstract Tech Stack Visual */}
                     <div className="flex gap-4 items-center">
-                      <div className="w-16 h-16 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-xs font-bold text-slate-300 shadow-[0_0_15px_rgba(79,124,255,0.2)]">Web</div>
+                      <div className="w-16 h-16 rounded-[6px] bg-white/5 border border-white/10 flex items-center justify-center text-xs font-bold text-slate-300 shadow-[0_0_15px_rgba(79,124,255,0.2)]">Web</div>
                       <div className="w-8 h-1 bg-gradient-to-r from-blue-500/50 to-emerald-500/50 rounded-full animate-[pulse_2s_ease-in-out_infinite]"></div>
-                      <div className="w-20 h-20 rounded-2xl bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-sm font-bold text-blue-400 shadow-[0_0_30px_rgba(79,124,255,0.3)]">API Core</div>
+                      <div className="w-20 h-20 rounded-[6px] bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-sm font-bold text-blue-400 shadow-[0_0_30px_rgba(79,124,255,0.3)]">API Core</div>
                       <div className="w-8 h-1 bg-gradient-to-r from-blue-500/50 to-purple-500/50 rounded-full animate-[pulse_2s_ease-in-out_infinite_1s]"></div>
-                      <div className="w-16 h-16 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-xs font-bold text-slate-300 shadow-[0_0_15px_rgba(139,92,246,0.2)]">PgSQL</div>
+                      <div className="w-16 h-16 rounded-[6px] bg-white/5 border border-white/10 flex items-center justify-center text-xs font-bold text-slate-300 shadow-[0_0_15px_rgba(139,92,246,0.2)]">PgSQL</div>
                     </div>
                     <div className="flex gap-4 items-center mt-2">
-                      <div className="w-16 h-16 rounded-2xl bg-emerald-500/5 border border-emerald-500/20 flex items-center justify-center text-xs font-bold text-emerald-400 shadow-[0_0_15px_rgba(16,185,129,0.1)]">Desktop</div>
-                      <div className="w-16 h-16 rounded-2xl bg-sky-500/5 border border-sky-500/20 flex items-center justify-center text-xs font-bold text-sky-400 shadow-[0_0_15px_rgba(14,165,233,0.1)]">Android</div>
+                      <div className="w-16 h-16 rounded-[6px] bg-emerald-500/5 border border-emerald-500/20 flex items-center justify-center text-xs font-bold text-emerald-400 shadow-[0_0_15px_rgba(16,185,129,0.1)]">Desktop</div>
+                      <div className="w-16 h-16 rounded-[6px] bg-sky-500/5 border border-sky-500/20 flex items-center justify-center text-xs font-bold text-sky-400 shadow-[0_0_15px_rgba(14,165,233,0.1)]">Android</div>
                     </div>
                   </div>
                 </div>
@@ -442,13 +533,16 @@ export default function Home() {
           </div>
 
           <div style={{ display: 'flex', justifyContent: 'center', gap: '1rem', flexWrap: 'wrap' }}>
-            <a href="https://linkedin.com/in/ilham-hkr-69273a333" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-full bg-white/5 border border-white/10 hover:bg-white/10 hover:border-blue-500/50 transition-all text-sm font-medium">
+            <a href="https://linkedin.com/in/ilham-hkr-69273a333" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-6 py-3 rounded-[6px] bg-white/5 border border-white/10 hover:bg-white/10 hover:border-blue-500/50 transition-all text-sm font-medium hover:-translate-y-1">
+              <LinkedinIcon size={18} />
               LinkedIn
             </a>
-            <a href="https://github.com/hkrilham" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-full bg-white/5 border border-white/10 hover:bg-white/10 hover:border-blue-500/50 transition-all text-sm font-medium">
+            <a href="https://github.com/hkrilham" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-6 py-3 rounded-[6px] bg-white/5 border border-white/10 hover:bg-white/10 hover:border-blue-500/50 transition-all text-sm font-medium hover:-translate-y-1">
+              <GithubIcon size={18} />
               GitHub
             </a>
-            <a href="https://hkrion.com" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-full bg-white/5 border border-white/10 hover:bg-white/10 hover:border-blue-500/50 transition-all text-sm font-medium">
+            <a href="https://hkrion.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-6 py-3 rounded-[6px] bg-white/5 border border-white/10 hover:bg-white/10 hover:border-blue-500/50 transition-all text-sm font-medium hover:-translate-y-1">
+              <ExternalLink size={18} />
               hkrion.com
             </a>
           </div>
