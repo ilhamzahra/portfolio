@@ -19,7 +19,24 @@ export default function Home() {
     };
 
     window.addEventListener("mousemove", handleMouseMove);
-    return () => window.removeEventListener("mousemove", handleMouseMove);
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, { threshold: 0.1 });
+    
+    // Add small delay to ensure DOM is ready
+    setTimeout(() => {
+      document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+    }, 100);
+
+    return () => {
+      window.removeEventListener("mousemove", handleMouseMove);
+      observer.disconnect();
+    };
   }, []);
 
   const addToRefs = (el: HTMLDivElement | null) => {
@@ -77,7 +94,7 @@ export default function Home() {
       </section>
 
       {/* Enterprise Architecture Flow Section */}
-      <section id="architecture" className="section">
+      <section id="architecture" className="section reveal">
         <div className="container">
           <h2 className="heading-lg text-center" style={{ marginBottom: '4rem' }}>Enterprise Architecture Flow</h2>
           
@@ -148,7 +165,7 @@ export default function Home() {
       </section>
 
       {/* Technology Stack */}
-      <section id="stack" className="section">
+      <section id="stack" className="section reveal">
         <div className="container">
           <h2 className="heading-lg">Technology Stack</h2>
           <p className="text-large" style={{ marginBottom: '3rem' }}>Powering modern enterprise applications.</p>
@@ -177,7 +194,7 @@ export default function Home() {
       </section>
 
       {/* Services */}
-      <section id="services" className="section">
+      <section id="services" className="section reveal">
         <div className="container">
           <h2 className="heading-lg">Enterprise Services</h2>
           <p className="text-large" style={{ marginBottom: '3rem' }}>End-to-end software development solutions.</p>
@@ -197,7 +214,7 @@ export default function Home() {
       </section>
 
       {/* Experience Section */}
-      <section id="experience" className="section">
+      <section id="experience" className="section reveal">
         <div className="container">
           <h2 className="heading-lg">Professional Experience</h2>
           <p className="text-large" style={{ marginBottom: '3rem' }}>Building and scaling enterprise businesses.</p>
@@ -237,7 +254,7 @@ export default function Home() {
       </section>
 
       {/* Projects Section */}
-      <section id="projects" className="section">
+      <section id="projects" className="section reveal">
         <div className="container">
           <h2 className="heading-lg">Featured Projects</h2>
           <p className="text-large" style={{ marginBottom: '3rem' }}>Enterprise-grade solutions solving real business problems.</p>
@@ -353,7 +370,7 @@ export default function Home() {
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', marginBottom: '2rem' }}>
                   <div>
                     <h3 className="heading-lg" style={{ marginBottom: '0.5rem' }}>
-                      <a href="https://www.hkrion.com" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', textDecoration: 'none', color: 'inherit', transition: 'color 0.2s' }} onMouseOver={(e) => e.currentTarget.style.color = 'var(--primary)'} onMouseOut={(e) => e.currentTarget.style.color = 'inherit'}>
+                      <a href="https://hkrion.com" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', textDecoration: 'none', color: 'inherit', transition: 'color 0.2s' }} onMouseOver={(e) => e.currentTarget.style.color = 'var(--primary)'} onMouseOut={(e) => e.currentTarget.style.color = 'inherit'}>
                         HKRION POS SaaS Platform
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
                       </a>
@@ -424,14 +441,14 @@ export default function Home() {
             </a>
           </div>
 
-          <div style={{ display: 'flex', justifyContent: 'center', gap: '3rem', color: 'var(--text-muted)' }}>
-            <a href="https://linkedin.com/in/ilham-hkr-69273a333" target="_blank" rel="noopener noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+          <div style={{ display: 'flex', justifyContent: 'center', gap: '1rem', flexWrap: 'wrap' }}>
+            <a href="https://linkedin.com/in/ilham-hkr-69273a333" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-full bg-white/5 border border-white/10 hover:bg-white/10 hover:border-blue-500/50 transition-all text-sm font-medium">
               LinkedIn
             </a>
-            <a href="https://github.com/hkrilham" target="_blank" rel="noopener noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+            <a href="https://github.com/hkrilham" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-full bg-white/5 border border-white/10 hover:bg-white/10 hover:border-blue-500/50 transition-all text-sm font-medium">
               GitHub
             </a>
-            <a href="https://hkrion.com" target="_blank" rel="noopener noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+            <a href="https://hkrion.com" target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-full bg-white/5 border border-white/10 hover:bg-white/10 hover:border-blue-500/50 transition-all text-sm font-medium">
               hkrion.com
             </a>
           </div>

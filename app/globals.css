@@ -185,10 +185,22 @@ a:hover {
   font-size: 1.25rem;
   color: var(--text-muted);
   max-width: 650px;
-  margin-bottom: var(--space-md);
+  margin-bottom: var(--space-sm);
 }
 
-/* Components */
+/* Scroll Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Glass Card */
 .btn {
   display: inline-flex;
   align-items: center;
