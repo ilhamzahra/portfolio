@@ -196,6 +196,46 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Experience Section */}
+      <section id="experience" className="section">
+        <div className="container">
+          <h2 className="heading-lg">Professional Experience</h2>
+          <p className="text-large" style={{ marginBottom: '3rem' }}>Building and scaling enterprise businesses.</p>
+          
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
+            <div className="glass-card spotlight" ref={addToRefs}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', marginBottom: '1rem' }}>
+                <div>
+                  <h3 className="heading-md" style={{ color: 'var(--text-main)', marginBottom: '0.2rem' }}>Founder & Lead Software Engineer</h3>
+                  <div style={{ color: 'var(--primary)', fontWeight: 500, fontSize: '1.1rem' }}>IHM Tech / HKRION</div>
+                </div>
+                <div style={{ padding: '0.4rem 1rem', background: 'rgba(255,255,255,0.05)', borderRadius: '99px', fontSize: '0.9rem', color: 'var(--text-muted)' }}>
+                  Present
+                </div>
+              </div>
+              <p className="text-muted" style={{ lineHeight: '1.7' }}>
+                Founded and lead the engineering of two highly successful enterprise-grade SaaS POS platforms. Architected scalable microservices backends using Node.js & NestJS, highly responsive web applications with Next.js, cross-platform native desktop apps with Electron.js, and Android apps with Flutter. Successfully deployed these systems to active real-world businesses, digitizing their entire operational workflows.
+              </p>
+            </div>
+
+            <div className="glass-card spotlight" ref={addToRefs}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', marginBottom: '1rem' }}>
+                <div>
+                  <h3 className="heading-md" style={{ color: 'var(--text-main)', marginBottom: '0.2rem' }}>Independent Software Architect</h3>
+                  <div style={{ color: 'var(--primary)', fontWeight: 500, fontSize: '1.1rem' }}>Freelance & Consulting</div>
+                </div>
+                <div style={{ padding: '0.4rem 1rem', background: 'rgba(255,255,255,0.05)', borderRadius: '99px', fontSize: '0.9rem', color: 'var(--text-muted)' }}>
+                  Previous
+                </div>
+              </div>
+              <p className="text-muted" style={{ lineHeight: '1.7' }}>
+                Developed robust web applications and custom software solutions for various B2B and retail clients. Specialized in full-stack development (Laravel, React, PostgreSQL), modernizing business operations, and delivering end-to-end digital transformations tailored to unique business models.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Projects Section */}
       <section id="projects" className="section">
         <div className="container">
@@ -208,7 +248,12 @@ export default function Home() {
               <div style={{ padding: '3rem' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', marginBottom: '2rem' }}>
                   <div>
-                    <h3 className="heading-lg" style={{ marginBottom: '0.5rem' }}>IHM Tech POS System</h3>
+                    <h3 className="heading-lg" style={{ marginBottom: '0.5rem' }}>
+                      <a href="https://ihmtech.com" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', textDecoration: 'none', color: 'inherit', transition: 'color 0.2s' }} onMouseOver={(e) => e.currentTarget.style.color = 'var(--primary)'} onMouseOut={(e) => e.currentTarget.style.color = 'inherit'}>
+                        IHM Tech POS System
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                      </a>
+                    </h3>
                     <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
                       <span className="text-gradient" style={{ fontWeight: 600 }}>Architecture: Modern Laravel Enterprise System</span>
                     </div>
@@ -235,51 +280,29 @@ export default function Home() {
                   </div>
                   <div className="relative w-full h-[350px] md:h-[400px] overflow-hidden rounded-xl border border-white/10 bg-gradient-to-br from-[#050816] to-[#0a0f25] flex items-center justify-center perspective-[1000px]">
                     
-                    {/* Desktop Monitor SVG Mockup */}
-                    <div className="absolute z-10 transform -translate-x-12 md:-translate-x-16 -translate-y-4 rotate-y-[5deg]">
-                      <svg width="340" height="240" viewBox="0 0 340 240" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <rect x="2" y="2" width="336" height="200" rx="12" fill="#0f172a" stroke="#334155" strokeWidth="2" />
-                        <rect x="2" y="2" width="336" height="24" rx="12" fill="#1e293b" />
-                        <circle cx="16" cy="14" r="4" fill="#ef4444" />
-                        <circle cx="30" cy="14" r="4" fill="#f59e0b" />
-                        <circle cx="44" cy="14" r="4" fill="#10b981" />
-                        <path d="M140 204 L160 238 H180 L200 204 Z" fill="#334155" />
-                        <rect x="120" y="234" width="100" height="4" rx="2" fill="#475569" />
-                        
-                        {/* Mock Dashboard UI inside monitor */}
-                        <rect x="12" y="36" width="60" height="150" rx="4" fill="#1e293b" />
-                        <rect x="18" y="44" width="48" height="6" rx="3" fill="#334155" />
-                        <rect x="18" y="58" width="48" height="6" rx="3" fill="#334155" />
-                        <rect x="18" y="72" width="36" height="6" rx="3" fill="#334155" />
-                        
-                        <rect x="80" y="36" width="75" height="40" rx="6" fill="#0ea5e9" fillOpacity="0.2" stroke="#0ea5e9" strokeWidth="1" />
-                        <rect x="165" y="36" width="75" height="40" rx="6" fill="#10b981" fillOpacity="0.2" stroke="#10b981" strokeWidth="1" />
-                        <rect x="250" y="36" width="75" height="40" rx="6" fill="#8b5cf6" fillOpacity="0.2" stroke="#8b5cf6" strokeWidth="1" />
-                        
-                        <rect x="80" y="86" width="245" height="100" rx="6" fill="#1e293b" />
-                        <path d="M90 170 Q130 130 160 150 T220 120 T310 140" stroke="#0ea5e9" strokeWidth="2" fill="none" />
-                      </svg>
+                    {/* Desktop Monitor Image Mockup */}
+                    <div className="absolute z-10 transform -translate-x-12 md:-translate-x-16 -translate-y-4 rotate-y-[5deg] w-[340px] h-[240px] rounded-xl overflow-hidden border-2 border-[#1e293b] shadow-2xl shadow-black/50">
+                      <Image 
+                        src="/pos-desktop.png" 
+                        alt="POS Desktop Dashboard" 
+                        fill 
+                        style={{ objectFit: 'cover', objectPosition: 'top' }} 
+                        unoptimized 
+                      />
                       {/* CSS Glow overlay */}
-                      <div className="absolute inset-0 bg-blue-500/5 blur-xl rounded-full"></div>
+                      <div className="absolute inset-0 bg-blue-500/5 blur-xl rounded-full pointer-events-none"></div>
                     </div>
 
-                    {/* Mobile/Tablet SVG Mockup */}
-                    <div className="absolute z-20 transform -translate-x-[110px] md:-translate-x-[150px] translate-y-12 rotate-y-[15deg] rotate-x-[5deg]">
-                      <svg width="100" height="200" viewBox="0 0 100 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <rect x="2" y="2" width="96" height="196" rx="16" fill="#0f172a" stroke="#475569" strokeWidth="3" />
-                        <rect x="40" y="10" width="20" height="4" rx="2" fill="#334155" />
-                        
-                        {/* Mobile UI */}
-                        <rect x="12" y="24" width="76" height="60" rx="8" fill="#1e293b" />
-                        <rect x="20" y="34" width="40" height="8" rx="4" fill="#3b82f6" />
-                        <rect x="20" y="50" width="60" height="4" rx="2" fill="#334155" />
-                        
-                        <rect x="12" y="94" width="34" height="34" rx="6" fill="#10b981" fillOpacity="0.2" />
-                        <rect x="54" y="94" width="34" height="34" rx="6" fill="#f59e0b" fillOpacity="0.2" />
-                        
-                        <rect x="12" y="138" width="76" height="40" rx="6" fill="#1e293b" />
-                      </svg>
-                      <div className="absolute inset-0 bg-emerald-500/10 blur-xl rounded-full"></div>
+                    {/* Mobile/Tablet Image Mockup */}
+                    <div className="absolute z-20 transform -translate-x-[110px] md:-translate-x-[150px] translate-y-12 rotate-y-[15deg] rotate-x-[5deg] w-[110px] h-[220px] rounded-[16px] overflow-hidden border-[3px] border-[#334155] shadow-2xl shadow-black/60 bg-[#0f172a]">
+                      <Image 
+                        src="/pos-mobile.png" 
+                        alt="POS Mobile Dashboard" 
+                        fill 
+                        style={{ objectFit: 'cover', objectPosition: 'top' }} 
+                        unoptimized 
+                      />
+                      <div className="absolute inset-0 bg-emerald-500/10 blur-xl rounded-full pointer-events-none"></div>
                     </div>
 
                     {/* POS Printer & Receipt */}
@@ -329,14 +352,23 @@ export default function Home() {
               <div style={{ padding: '3rem' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', marginBottom: '2rem' }}>
                   <div>
-                    <h3 className="heading-lg" style={{ marginBottom: '0.5rem' }}>HKRION POS SaaS Platform</h3>
+                    <h3 className="heading-lg" style={{ marginBottom: '0.5rem' }}>
+                      <a href="https://www.hkrion.com" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', textDecoration: 'none', color: 'inherit', transition: 'color 0.2s' }} onMouseOver={(e) => e.currentTarget.style.color = 'var(--primary)'} onMouseOut={(e) => e.currentTarget.style.color = 'inherit'}>
+                        HKRION POS SaaS Platform
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                      </a>
+                    </h3>
                     <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
                       <span className="text-gradient" style={{ fontWeight: 600 }}>Architecture: Microservices + Cross-Platform</span>
                     </div>
                   </div>
-                  <div style={{ display: 'flex', gap: '0.5rem' }}>
+                  <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', maxWidth: '350px', justifyContent: 'flex-end' }}>
+                    <span style={{ padding: '0.3rem 0.8rem', background: 'rgba(79, 124, 255, 0.1)', color: 'var(--primary)', borderRadius: '6px', fontSize: '0.85rem' }}>Node.js</span>
                     <span style={{ padding: '0.3rem 0.8rem', background: 'rgba(79, 124, 255, 0.1)', color: 'var(--primary)', borderRadius: '6px', fontSize: '0.85rem' }}>Next.js</span>
                     <span style={{ padding: '0.3rem 0.8rem', background: 'rgba(79, 124, 255, 0.1)', color: 'var(--primary)', borderRadius: '6px', fontSize: '0.85rem' }}>NestJS</span>
+                    <span style={{ padding: '0.3rem 0.8rem', background: 'rgba(79, 124, 255, 0.1)', color: 'var(--primary)', borderRadius: '6px', fontSize: '0.85rem' }}>PostgreSQL</span>
+                    <span style={{ padding: '0.3rem 0.8rem', background: 'rgba(16, 185, 129, 0.1)', color: '#10b981', borderRadius: '6px', fontSize: '0.85rem' }}>Electron Desktop</span>
+                    <span style={{ padding: '0.3rem 0.8rem', background: 'rgba(14, 165, 233, 0.1)', color: '#0ea5e9', borderRadius: '6px', fontSize: '0.85rem' }}>Flutter Android</span>
                   </div>
                 </div>
 
@@ -344,18 +376,29 @@ export default function Home() {
                   <div>
                     <h4 style={{ fontSize: '1.1rem', color: 'var(--text-main)', marginBottom: '1rem' }}>Business Problem</h4>
                     <p className="text-muted" style={{ marginBottom: '2rem' }}>
-                      Businesses needed a scalable, multi-tenant POS platform with automated subscription billing and a unified experience across web and desktop environments.
+                      The market lacked a truly universal POS system suitable for ALL business types. Merchants needed a modern UI experience that scales effortlessly across web, desktop, and mobile platforms without sacrificing performance.
                     </p>
                     <h4 style={{ fontSize: '1.1rem', color: 'var(--text-main)', marginBottom: '1rem' }}>Solution & Features</h4>
                     <ul className="text-muted" style={{ paddingLeft: '1.2rem', display: 'flex', flexDirection: 'column', gap: '0.8rem' }}>
-                      <li>Designed and developed a comprehensive multi-tenant SaaS POS platform from the ground up.</li>
-                      <li>Built a highly responsive web application utilizing Next.js, backed by a robust NestJS backend.</li>
-                      <li>Developed a native cross-platform desktop application using Electron.js.</li>
-                      <li>Integrated automated payment gateways for seamless subscription and billing management.</li>
+                      <li>Engineered a highly advanced multi-tenant SaaS POS platform utilizing cutting-edge technologies.</li>
+                      <li>Designed a breathtaking, ultra-modern UI/UX ensuring minimal training time for retail staff.</li>
+                      <li>Developed a blazing fast Web App (Next.js), a robust Desktop App (Electron), and a native Android App (Flutter).</li>
+                      <li>Architected a scalable Node.js/NestJS microservices backend powered by PostgreSQL for high-volume transactions.</li>
                     </ul>
                   </div>
-                  <div style={{ background: 'rgba(0,0,0,0.3)', borderRadius: '12px', border: '1px solid var(--border-color)', display: 'flex', alignItems: 'center', justifyContent: 'center', minHeight: '300px' }}>
-                    <span className="text-muted">System Architecture Diagram</span>
+                  <div className="relative w-full h-[350px] overflow-hidden rounded-xl border border-white/10 bg-gradient-to-br from-[#050816] to-[#0a0f25] flex flex-col items-center justify-center gap-6">
+                    {/* Abstract Tech Stack Visual */}
+                    <div className="flex gap-4 items-center">
+                      <div className="w-16 h-16 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-xs font-bold text-slate-300 shadow-[0_0_15px_rgba(79,124,255,0.2)]">Web</div>
+                      <div className="w-8 h-1 bg-gradient-to-r from-blue-500/50 to-emerald-500/50 rounded-full animate-[pulse_2s_ease-in-out_infinite]"></div>
+                      <div className="w-20 h-20 rounded-2xl bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-sm font-bold text-blue-400 shadow-[0_0_30px_rgba(79,124,255,0.3)]">API Core</div>
+                      <div className="w-8 h-1 bg-gradient-to-r from-blue-500/50 to-purple-500/50 rounded-full animate-[pulse_2s_ease-in-out_infinite_1s]"></div>
+                      <div className="w-16 h-16 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-xs font-bold text-slate-300 shadow-[0_0_15px_rgba(139,92,246,0.2)]">PgSQL</div>
+                    </div>
+                    <div className="flex gap-4 items-center mt-2">
+                      <div className="w-16 h-16 rounded-2xl bg-emerald-500/5 border border-emerald-500/20 flex items-center justify-center text-xs font-bold text-emerald-400 shadow-[0_0_15px_rgba(16,185,129,0.1)]">Desktop</div>
+                      <div className="w-16 h-16 rounded-2xl bg-sky-500/5 border border-sky-500/20 flex items-center justify-center text-xs font-bold text-sky-400 shadow-[0_0_15px_rgba(14,165,233,0.1)]">Android</div>
+                    </div>
                   </div>
                 </div>
               </div>
